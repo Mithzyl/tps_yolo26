@@ -1,0 +1,11 @@
+# Ultralytics requirements
+# Usage: pip install -r requirements.txt
+
+# Base ----------------------------------------
+numpy
+pyautogui
+opencv-python
+pynput
+pywin32
+onnxruntime
+PyQt5

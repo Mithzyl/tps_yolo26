@@ -1,0 +1,45 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.egg
+
+# IDE / Editor
+.codebuddy/models.json
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Model files (large binaries, not source code)
+*.pt
+*.onnx
+*.engine
+*.trt
+*.mlmodel
+*.tflite
+*.h5
+*.pth
+
+# Dataset (auto-generated / large)
+dataset/
+
+# Training outputs
+runs/
+
+# OS junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
+*.log

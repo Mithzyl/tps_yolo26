@@ -1,0 +1,12 @@
+---
+description: 
+alwaysApply: true
+enabled: true
+updatedAt: 2026-05-02T13:19:19.854Z
+provider: 
+---
+
+总是使用虚拟环境, 
+这是一个模型迁移项目，目标是将yolov9 模型，升级为yolo26 模型
+旧的项目代码存放在old文件夹中
+图像存放在images文件夹中
